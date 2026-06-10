@@ -1,0 +1,27 @@
+{
+  "name": "@meetopenbot/github",
+  "version": "0.0.1",
+  "description": "Manage your GitHub repositories, issues, and pull requests from OpenBot",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "@ai-sdk/openai": "^3.0.64",
+    "@meetopenbot/plugin-sdk": "^0.1.2",
+    "@octokit/rest": "^22.0.0",
+    "ai": "^6.0.185",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.3"
+  }
+}
